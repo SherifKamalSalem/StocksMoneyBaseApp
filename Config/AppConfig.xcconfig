@@ -1,0 +1,3 @@
+#include? "Secrets.xcconfig"
+
+RAPIDAPI_KEY = $(inherited)

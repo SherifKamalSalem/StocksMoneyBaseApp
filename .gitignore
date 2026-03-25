@@ -34,3 +34,6 @@ Carthage/Checkouts/
 !default.mode2v3
 *.perspectivev3
 !default.perspectivev3
+
+# Local secrets
+Config/Secrets.xcconfig
