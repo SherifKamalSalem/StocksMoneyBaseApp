@@ -109,3 +109,4 @@ public final class StocksViewModel {
         filteredStocks = filterUseCase.execute(stocks: stocks, query: searchQuery)
     }
 }
+
