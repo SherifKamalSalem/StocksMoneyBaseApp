@@ -13,16 +13,12 @@ let package = Package(
     ],
     dependencies: [
         .package(path: "../Core"),
-        .package(path: "../Networking"),
-        .package(url: "https://github.com/hmlongco/Factory", from: "2.3.0"),
     ],
     targets: [
         .target(
             name: "Navigation",
             dependencies: [
                 "Core",
-                "Networking",
-                "Factory",
             ]
         ),
         .testTarget(

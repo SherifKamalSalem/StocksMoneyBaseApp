@@ -1,6 +1,6 @@
 import Foundation
 
-public enum Sheet: Identifiable, Hashable, Sendable {
+public enum Sheet: Identifiable, Hashable {
     case search
 
     public var id: String {
