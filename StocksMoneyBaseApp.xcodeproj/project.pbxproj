@@ -8,7 +8,6 @@
 
 /* Begin PBXBuildFile section */
 		42D6EE382F74272F00C6D417 /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42D6EE352F74272F00C6D417 /* AppRootView.swift */; };
-		42D6EE392F74272F00C6D417 /* StockDetailRepositoryImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42D6EE362F74272F00C6D417 /* StockDetailRepositoryImpl.swift */; };
 		42D6EE3A2F74272F00C6D417 /* StocksMoneyBaseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42D6EE372F74272F00C6D417 /* StocksMoneyBaseApp.swift */; };
 		42D6EE3D2F74277800C6D417 /* Core in Frameworks */ = {isa = PBXBuildFile; productRef = 42D6EE3C2F74277800C6D417 /* Core */; };
 		42D6EE402F74279200C6D417 /* Networking in Frameworks */ = {isa = PBXBuildFile; productRef = 42D6EE3F2F74279200C6D417 /* Networking */; };
@@ -40,7 +39,6 @@
 		42D6EE182F74267800C6D417 /* StocksMoneyBaseAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StocksMoneyBaseAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		42D6EE222F74267800C6D417 /* StocksMoneyBaseAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StocksMoneyBaseAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		42D6EE352F74272F00C6D417 /* AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRootView.swift; sourceTree = "<group>"; };
-		42D6EE362F74272F00C6D417 /* StockDetailRepositoryImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockDetailRepositoryImpl.swift; sourceTree = "<group>"; };
 		42D6EE372F74272F00C6D417 /* StocksMoneyBaseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StocksMoneyBaseApp.swift; sourceTree = "<group>"; };
 		42D6EE4D2F74280000C6D417 /* AppConfig.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/AppConfig.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -89,7 +87,6 @@
 			children = (
 				42D6EE4D2F74280000C6D417 /* AppConfig.xcconfig */,
 				42D6EE352F74272F00C6D417 /* AppRootView.swift */,
-				42D6EE362F74272F00C6D417 /* StockDetailRepositoryImpl.swift */,
 				42D6EE372F74272F00C6D417 /* StocksMoneyBaseApp.swift */,
 				42D6EE0D2F74267700C6D417 /* StocksMoneyBaseApp */,
 				42D6EE0C2F74267700C6D417 /* Products */,
@@ -210,12 +207,12 @@
 			mainGroup = 42D6EE022F74267700C6D417;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				42D6EE3B2F74277800C6D417 /* XCLocalSwiftPackageReference "../MoneyBase/StocksApp/Packages/Core" */,
-				42D6EE3E2F74279200C6D417 /* XCLocalSwiftPackageReference "../MoneyBase/StocksApp/Packages/Networking" */,
-				42D6EE412F7427A800C6D417 /* XCLocalSwiftPackageReference "../MoneyBase/StocksApp/Packages/DesignSystem" */,
-				42D6EE442F7427C300C6D417 /* XCLocalSwiftPackageReference "../MoneyBase/StocksApp/Packages/StocksListFeature" */,
-				42D6EE472F7427D900C6D417 /* XCLocalSwiftPackageReference "../MoneyBase/StocksApp/Packages/Navigation" */,
-				42D6EE4A2F7427F000C6D417 /* XCLocalSwiftPackageReference "../MoneyBase/StocksApp/Packages/StockDetailFeature" */,
+				42D6EE3B2F74277800C6D417 /* XCLocalSwiftPackageReference "Packages/Core" */,
+				42D6EE3E2F74279200C6D417 /* XCLocalSwiftPackageReference "Packages/Networking" */,
+				42D6EE412F7427A800C6D417 /* XCLocalSwiftPackageReference "Packages/DesignSystem" */,
+				42D6EE442F7427C300C6D417 /* XCLocalSwiftPackageReference "Packages/StocksListFeature" */,
+				42D6EE472F7427D900C6D417 /* XCLocalSwiftPackageReference "Packages/Navigation" */,
+				42D6EE4A2F7427F000C6D417 /* XCLocalSwiftPackageReference "Packages/StockDetailFeature" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 42D6EE0C2F74267700C6D417 /* Products */;
@@ -259,7 +256,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				42D6EE382F74272F00C6D417 /* AppRootView.swift in Sources */,
-				42D6EE392F74272F00C6D417 /* StockDetailRepositoryImpl.swift in Sources */,
 				42D6EE3A2F74272F00C6D417 /* StocksMoneyBaseApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -609,29 +605,29 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		42D6EE3B2F74277800C6D417 /* XCLocalSwiftPackageReference "../MoneyBase/StocksApp/Packages/Core" */ = {
+		42D6EE3B2F74277800C6D417 /* XCLocalSwiftPackageReference "Packages/Core" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = ../MoneyBase/StocksApp/Packages/Core;
+			relativePath = Packages/Core;
 		};
-		42D6EE3E2F74279200C6D417 /* XCLocalSwiftPackageReference "../MoneyBase/StocksApp/Packages/Networking" */ = {
+		42D6EE3E2F74279200C6D417 /* XCLocalSwiftPackageReference "Packages/Networking" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = ../MoneyBase/StocksApp/Packages/Networking;
+			relativePath = Packages/Networking;
 		};
-		42D6EE412F7427A800C6D417 /* XCLocalSwiftPackageReference "../MoneyBase/StocksApp/Packages/DesignSystem" */ = {
+		42D6EE412F7427A800C6D417 /* XCLocalSwiftPackageReference "Packages/DesignSystem" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = ../MoneyBase/StocksApp/Packages/DesignSystem;
+			relativePath = Packages/DesignSystem;
 		};
-		42D6EE442F7427C300C6D417 /* XCLocalSwiftPackageReference "../MoneyBase/StocksApp/Packages/StocksListFeature" */ = {
+		42D6EE442F7427C300C6D417 /* XCLocalSwiftPackageReference "Packages/StocksListFeature" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = ../MoneyBase/StocksApp/Packages/StocksListFeature;
+			relativePath = Packages/StocksListFeature;
 		};
-		42D6EE472F7427D900C6D417 /* XCLocalSwiftPackageReference "../MoneyBase/StocksApp/Packages/Navigation" */ = {
+		42D6EE472F7427D900C6D417 /* XCLocalSwiftPackageReference "Packages/Navigation" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = ../MoneyBase/StocksApp/Packages/Navigation;
+			relativePath = Packages/Navigation;
 		};
-		42D6EE4A2F7427F000C6D417 /* XCLocalSwiftPackageReference "../MoneyBase/StocksApp/Packages/StockDetailFeature" */ = {
+		42D6EE4A2F7427F000C6D417 /* XCLocalSwiftPackageReference "Packages/StockDetailFeature" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = ../MoneyBase/StocksApp/Packages/StockDetailFeature;
+			relativePath = Packages/StockDetailFeature;
 		};
 /* End XCLocalSwiftPackageReference section */
 
