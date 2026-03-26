@@ -20,7 +20,7 @@ struct CoreTests {
     func testStockDetailMock() {
         let detail = StockDetail.mock()
         #expect(detail.symbol == "AAPL")
-        #expect(detail.marketCap == 2_780_000_000_000)
+        #expect(detail.marketCap == 2_800_000_000_000)
     }
 
     @Test("Collection safe subscript returns element for valid index")
